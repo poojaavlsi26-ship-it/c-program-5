@@ -1,0 +1,25 @@
+#include <stdio.h>
+
+struct Employee {
+    int id;
+    char name[50];
+    float salary;
+};
+
+int main() {
+    struct Employee e;
+    float hra, da, gross;
+
+    scanf("%d %49s %f", &e.id, e.name, &e.salary);
+
+    hra = e.salary * 0.20;
+    da = e.salary * 0.10;
+
+    gross = e.salary + hra + da;
+
+    printf("Employee ID = %d\n", e.id);
+    printf("Name = %s\n", e.name);
+    printf("Gross Salary = %.2f", gross);
+
+    return 0;
+}
