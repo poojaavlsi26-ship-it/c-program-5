@@ -1,0 +1,38 @@
+#include <stdio.h>
+
+struct Student {
+    char name[50];
+    int marks[5];
+    int total;
+    float average;
+};
+
+int main() {
+    struct Student s;
+    int i;
+
+    scanf("%49s", s.name);
+
+    s.total = 0;
+
+    for(i = 0; i < 5; i++) {
+        scanf("%d", &s.marks[i]);
+        s.total += s.marks[i];
+    }
+
+    s.average = s.total / 5.0;
+
+    printf("Total = %d\n", s.total);
+    printf("Average = %.2f\n", s.average);
+
+    if(s.average >= 90)
+        printf("Grade = A");
+    else if(s.average >= 75)
+        printf("Grade = B");
+    else if(s.average >= 50)
+        printf("Grade = C");
+    else
+        printf("Grade = F");
+
+    return 0;
+}
